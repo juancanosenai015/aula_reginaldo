@@ -1,0 +1,14 @@
+{
+  "name": "tarefa_reginaldo",
+  "version": "1.0.0",
+  "description": "tarefa de nodejs do professor reginaldo",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
